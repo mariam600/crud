@@ -1,0 +1,39 @@
+body {
+  background-color: #f7f9fb;
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-weight: bold;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.table img {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.alert {
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+  table {
+    font-size: 13px;
+  }
+  td img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+  button.btn {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}

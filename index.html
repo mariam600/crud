@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <h1 class="text text-center text-primary mt-2 mb-4">Product Managment System</h1>
+
+  <div class="container">
+    <div class="row">
+      
+      <div class="form-floating mb-3">
+        <input oninput="ValidateProductInputs(this)" type="text" class="form-control" id="ProductName" placeholder="Product Name">
+        <div class="alert alert-danger d-none" role="alert">
+          Should start with a capital letter and have 3–11 letters total.
+        </div>
+        <label for="ProductName">Product Name</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <input oninput="ValidateProductInputs(this)" type="number" class="form-control" id="ProductPrice" placeholder="Product Price">
+        <div class="alert alert-danger d-none" role="alert">
+          Price must be between 10 and 100.
+        </div>
+        <label for="ProductPrice">Product Price</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <input oninput="ValidateProductInputs(this)" type="text" class="form-control" id="ProductCategory" placeholder="Category">
+        <div class="alert alert-danger d-none" role="alert">
+          Category must be one of: tv, mobile, screen, laptop.
+        </div>
+        <label for="ProductCategory">Product Category</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <textarea oninput="ValidateProductInputs(this)" class="form-control" id="ProductDescription" placeholder="Product Description"></textarea>
+        <div class="alert alert-danger d-none" role="alert">
+          Should start with a capital letter and have 3–11 letters total.
+        </div>
+        <label for="ProductDescription">Product Description</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <input type="file" class="form-control" accept="image/*" id="ProductImage" placeholder="Product Image">
+        <label for="ProductImage">Product Image</label>
+      </div>
+
+    </div>
+
+    <button id="addBtn" class="btn btn-primary mt-2 ms-auto d-block" onclick="addproduct()" disabled>Add</button>
+    <button id="UpdateBtn" class="btn btn-success mt-2 ms-auto d-block d-none" onclick="Updateproduct()">Update</button>
+  </div>
+
+  <div class="container">
+    <div class="form-floating my-3">
+      <input oninput="searchproducts(this.value)" type="search" class="form-control" id="ProductSearchInput" placeholder="Search Product name">
+      <label for="ProductSearchInput">Search Product name ...</label>
+    </div>
+
+    <table class="table text-center">
+      <thead>
+        <tr>
+          <th scope="col">No.</th>
+          <th scope="col">Image</th>
+          <th scope="col">Name</th>
+          <th scope="col">Price</th>
+          <th scope="col">Category</th>
+          <th scope="col">Description</th>
+          <th scope="col">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="myBody">
+        <tr>
+          <th scope="row">1</th>
+          <td>Iphone</td>
+          <td>1000</td>
+          <td>Mobile</td>
+          <td>Good</td>
+          <td>
+            <button class="btn btn-danger"><i class="fa-solid fa-trash"></i> Delete</button>
+            <button class="btn btn-success"><i class="fa-solid fa-pen-to-square"></i> Update</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
